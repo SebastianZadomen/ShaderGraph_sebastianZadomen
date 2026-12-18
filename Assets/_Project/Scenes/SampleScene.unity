@@ -322,7 +322,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 9eba0d536576a2849ba7de5fe895930b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -557,6 +557,7 @@ GameObject:
   - component: {fileID: 2133899963}
   - component: {fileID: 2133899962}
   - component: {fileID: 2133899961}
+  - component: {fileID: 2133899965}
   m_Layer: 0
   m_Name: Sphere
   m_TagString: Untagged
@@ -657,6 +658,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2133899965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133899960}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d099831b5188ae4fb9967939b20aed7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  dsMaterial: {fileID: 2100000, guid: 61784bf33b1063c4a961c4fea5181356, type: 2}
+  speed: 0.5
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

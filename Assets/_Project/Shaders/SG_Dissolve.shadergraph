@@ -2027,7 +2027,7 @@
     "m_ObjectId": "b959e994da1f46ae9e388ca982d0d2a7",
     "m_Title": "Edge Mask",
     "m_Position": {
-        "x": 1044.0001220703125,
+        "x": 1044.0,
         "y": 508.00006103515627
     }
 }
@@ -2285,7 +2285,7 @@
     "m_Title": "Edge Color & Emission",
     "m_Position": {
         "x": 316.0,
-        "y": -183.0
+        "y": -182.99996948242188
     }
 }
 
@@ -2543,8 +2543,8 @@
     "m_ObjectId": "e63bdb12b7f94687990e49ffe80ea9c8",
     "m_Title": "Dissolve Cutout",
     "m_Position": {
-        "x": 1013.0000610351563,
-        "y": -183.0
+        "x": 1013.0,
+        "y": -182.99996948242188
     }
 }
 
